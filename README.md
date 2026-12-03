@@ -7,6 +7,7 @@ montre une relation apparente, mais elle disparaît sur les variations.
 
 ## Lancer le code
 pip install numpy matplotlib
+
 python fichier_1.py
 
 ## Remarque
