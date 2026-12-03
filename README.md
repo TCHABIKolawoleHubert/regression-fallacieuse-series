@@ -8,7 +8,7 @@ montre une relation apparente, mais elle disparaît sur les variations.
 ## Lancer le code
 pip install numpy matplotlib
 
-python fichier_1.py
+py fichier_1.py
 
 ## Remarque
 Il s'agit d'une simulation pédagogique, pas d'une étude sur de vraies données de marché.
